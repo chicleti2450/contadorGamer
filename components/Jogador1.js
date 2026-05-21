@@ -1,5 +1,5 @@
 //Importa o React e o useState
-//useState serve para criar valores que podem mudarna tela
+//useState serve para criar valores que podem mudar na tela
 import React, { useState } from "react";
 
 //Importa componentes nativos do react native
@@ -30,6 +30,11 @@ export default function Jogador1() {
   function diminuir() {
     //pega o valor atual e subtrai -1
     setPontos(pontos - 1);
+  }
+
+  //Os pontos não podem ficar abaixo de 0
+       if (pontos < 0) {
+        setPontos(0);
   }
 
   //Função para resetar o contador
@@ -81,7 +86,7 @@ const styles = StyleSheet.create({
   // ESTILO DA TELA PRINCIPAL
   container: {
     flex: 1, //OUPA A TELA TODA
-    backgroundColor: '#121212', //COR DE FUNDO
+    backgroundColor: '#b65a5a', //COR DE FUNDO
     alignItems: 'center', //CENTRALIZA HORIZONTALMENTE
     justifyContent: 'center', //CENTRALIZA VERTICALMENTE
     padding: 20, //ESPACAMENTO INTERNO
@@ -90,7 +95,7 @@ const styles = StyleSheet.create({
   //ESTILO DO TÍTULO
   titulo: {
     fontSize: 32, //TAMANHO DA FONTE
-    color: '#00ff88', //COR DO TEXTO
+    color: '#570000', //COR DO TEXTO
     fontWeight: 'bold', //TEXTO EM NEGRITO
     marginBottom: 30, //ESPAÇO ABAIXO
   },
@@ -111,7 +116,7 @@ const styles = StyleSheet.create({
 
   //ESTILO DOS BOTÕES +1 E -1
   botao: {
-    backgroundColor: '#00ff88', //COR DO BOTÃO
+    backgroundColor: '#0b9c58', //COR DO BOTÃO
     paddingVertical: 15, //ESPAÇAMENTO VERTICAL
     paddingHorizontal: 30, //ESPAÇAMENTO HORIZONTAL
     borderRadius: 12, //ARREDONDAS AS BORDAS
@@ -120,7 +125,7 @@ const styles = StyleSheet.create({
 
   //ESTILO DO BOTÃO RESETAR
   botaoReset: {
-    backgroundColor: '#ff3b30', //COR VERMELHA
+    backgroundColor: '#ff0d00', //COR VERMELHA
     paddingVertical: 15, //ESPAÇAMENTO VERTICAL
     paddingHorizontal: 40, //ESPAÇAMENTO HORIZONTAL
     borderRadius: 12, //BORDAS ARREDONDADAS
