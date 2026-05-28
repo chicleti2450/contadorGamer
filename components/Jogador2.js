@@ -183,6 +183,7 @@ const styles = StyleSheet.create({
         fontSize: 80,
         // COR BRANCA
         color: '#fff',
+    
         // ESPAÇO ABAIXO
         marginBottom: 40,
         // NEGRITO
