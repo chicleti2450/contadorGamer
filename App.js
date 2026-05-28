@@ -11,6 +11,7 @@ import { createDrawerNavigator } from '@react-navigation/drawer';
 //Importar as telas
 import Jogador1 from './components/Jogador1';
 import Jogador2 from './components/Jogador2';
+import Jogador2at from './components/Jogador2-atividade';
 
 //Cria o Drawer 
 const Drawer = createDrawerNavigator();
@@ -35,11 +36,9 @@ export default function APP(){
          // nome que aparece no menu
          name= "Modo multiplayer: Dois Jogadores"
          // componente que será aberto
-         component= {Jogador1}
          component={Jogador2}
         />
 
-        {/*  Tela do Jogador1 */}
       </Drawer.Navigator>
     </NavigationContainer>
 
